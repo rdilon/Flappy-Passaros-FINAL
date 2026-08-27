@@ -1,3 +1,5 @@
+//Estou vivo!!!
+global.perdeu=false;
 //Aplicando gravidade
 gravity=0.1;
 

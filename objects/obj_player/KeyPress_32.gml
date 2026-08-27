@@ -1,5 +1,8 @@
+//Se eu colidi co alguma coisa, eu não posso voar
+if(global.perdeu)	exit;
+
 //Se o image index não é 0, sai do evento sem animar
-if(image_index>=1) exit;
+if(image_index>=1)	exit;
 
 //Velocidade para voar
 vspeed=-4;

@@ -26,7 +26,7 @@
   "origin":4,
   "parent":{
     "name":"bg",
-    "path":"folders/Sprites/jogo/bg.yy",
+    "path":"folders/Sprites/bg.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
