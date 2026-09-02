@@ -19,6 +19,7 @@ function perdeu()
 	layer_hspeed("bg_arvores",0);
 	layer_hspeed("bg_reflexo_arvores",0);
 	layer_hspeed("bg_reflexo_agua",0);
+	layer_hspeed("level",0);
 
 	//Vou mudar de direção porque colidi
 	vspeed = -4;
