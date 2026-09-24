@@ -43,6 +43,7 @@
     {"id":{"name":"obj_passaro","path":"objects/obj_passaro/obj_passaro.yy",},},
     {"id":{"name":"obj_peixe","path":"objects/obj_peixe/obj_peixe.yy",},},
     {"id":{"name":"obj_player","path":"objects/obj_player/obj_player.yy",},},
+    {"id":{"name":"obj_pontos","path":"objects/obj_pontos/obj_pontos.yy",},},
     {"id":{"name":"rm_jogo","path":"rooms/rm_jogo/rm_jogo.yy",},},
     {"id":{"name":"scr_inicio","path":"scripts/scr_inicio/scr_inicio.yy",},},
     {"id":{"name":"spr_arvore","path":"sprites/spr_arvore/spr_arvore.yy",},},
