@@ -1,29 +1,25 @@
-
-//Variavel global para verificar se o joigador perdeu o jogo
 global.perdeu=false;
 
-//Variavel pontos
 global.pontos=0;
 
+global.level=1;
 
-//Função colisao
+//global.lista_pontos = [5,10,15,20,30,50,80,120,150,200];
 
-function perdeu()
-{
-	//Se eu perdi, não posso perder de novo a mesma vida
-	if(global.perdeu==true)	exit;
+//global.lista_pontos = [20,50,80,120,180,240,300,360,440,500];
 
-	//Colidi com a arvore entao perdi
-	global.perdeu=true;
+global.lista_pontos = [10,25,50,80,120,160,200,250,300,400];
 
-	//Pausando o cenario
-	layer_hspeed("bg_arvores",0);
-	layer_hspeed("bg_reflexo_arvores",0);
-	layer_hspeed("bg_reflexo_agua",0);
-	layer_hspeed("level",0);
-	
+global.peixe=0;
 
-	//Vou mudar de direção porque colidi
-	vspeed = -4;
+global.destino = rm_jogo;
 
-}
+global.transicao=false;
+
+global.item_bloqueado = [0,1,1];
+
+global.sprite_player = spr_player;
+
+global.ativa_efeitos = true;
+
+//global.comprado=false;

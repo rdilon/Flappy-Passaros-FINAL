@@ -1,0 +1,1 @@
+//if(global.perdeu) global.peixe=0;

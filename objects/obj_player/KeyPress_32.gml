@@ -1,12 +1,12 @@
-//Se eu colidi co alguma coisa, eu não posso voar
-if(global.perdeu)	exit;
+//SE PERDU, NÃO BATE MAIS ASA
 
-//Se o image index não é 0, sai do evento sem animar
-if(image_index>=1)	exit;
+if(global.perdeu) exit;
 
-//Velocidade para voar
-vspeed=-4;
-//Iniciando a animação do voo pelo frame 2 onde a asa ja esta batendo
-image_index=1;
-//ativando a animação
-image_speed=1;
+//AJUSTANDO A AIMAÇÃO DE BATER AS ASAS
+
+if(image_index<1)
+{	
+	vspeed=-3;
+	image_speed=1;
+	image_index=1;
+}

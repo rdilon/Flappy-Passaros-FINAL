@@ -1,8 +1,7 @@
-//Estou vivo!!!
-global.perdeu=false;
-//Aplicando gravidade
-gravity=0.1;
-
-//Zerando a animação para a ave plainar
-image_index=0;
+//ATIVANDO A GRAVIDADE DO JOGO
+gravity=0.05;
+//VELOCIDADE DO PLAYER
 image_speed=0;
+
+//Usando a sprite correta
+sprite_index = global.sprite_player;
